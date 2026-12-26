@@ -11,6 +11,7 @@ import me.teakivy.teakstweaks.packs.moremobheads.mobs.special.WitherHead;
 import org.bukkit.Material;
 import org.bukkit.Sound;
 import org.bukkit.entity.EntityType;
+import org.w3c.dom.Entity;
 
 public class HeadRegister {
 
@@ -39,6 +40,7 @@ public class HeadRegister {
         new BasicMobHead("enderman", EntityType.ENDERMAN, Sound.ENTITY_ENDERMAN_SCREAM);
         new BasicMobHead("endermite", EntityType.ENDERMITE, Sound.ENTITY_ENDERMITE_AMBIENT);
         new BasicMobHead("evoker", EntityType.EVOKER, Sound.ENTITY_EVOKER_PREPARE_WOLOLO);
+        new BasicMobHead("frostbite", EntityType.FROSTBITE, Sound.ENTITY_FROSTBITE_AMBIENT);
         new BasicMobHead("ghast", EntityType.GHAST, Sound.ENTITY_GHAST_SCREAM);
         new BasicMobHead("glow_squid", EntityType.GLOW_SQUID, Sound.ENTITY_GLOW_SQUID_AMBIENT);
         new BasicMobHead("guardian", EntityType.GUARDIAN, Sound.ENTITY_GUARDIAN_ATTACK);

@@ -65,7 +65,7 @@ dependencies {
         compileOnly(library)
     }
 
-    paperweight.paperDevBundle("26.3.build.263-stable")
+    paperweight.paperDevBundle("26.4.1.build.81-alpha")
 }
 
 artifacts {
